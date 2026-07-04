@@ -1,0 +1,6 @@
+@echo off
+echo Compiling...
+javac -cp "lib/*" -d out src\studentapp\*.java src\studentapp\db\*.java src\studentapp\model\*.java src\studentapp\exceptions\*.java src\studentapp\manager\*.java src\studentapp\utils\*.java
+
+echo Starting Student Management System...
+java -cp "out;lib/*" studentapp.StudentManagementGUI
